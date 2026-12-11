@@ -1,0 +1,19 @@
+{
+  "name": "discord-quests",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "discord-quests": "src/main.ts"
+  },
+  "scripts": {
+    "typecheck": "bun check",
+    "build": "bun build --check --compile src/main.ts --outfile dist/discord-quests"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
